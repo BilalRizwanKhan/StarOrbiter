@@ -193,11 +193,11 @@ The Cloud Run service provides a managed HTTPS certificate, which is also what m
 
 *Every team must redeem and use Google Cloud credits and provide proof of redemption and what they were used for.*
 
-- **Billing account ID:** `[TO FILL]`
-- **GCP project ID:** `[TO FILL]`
-- **Credits redeemed (amount):** `[TO FILL]`
-- **Redemption date:** `[TO FILL]`
-- **Proof file/link:** `[TO FILL: e.g. proof/gcp-credits-redemption.png]`
+- **Billing account ID:** `bilalrizwwan@gmail.com`
+- **GCP project ID:** `voice-lang-buildathon-516115`
+- **Credits redeemed (amount):** `4 Times`
+- **Redemption date:** `December 02, 2026`
+- **Proof file/link:** `(https://github.com/BilalRizwanKhan/StarOrbiter/blob/main/creditclaimproof.csv)`
 
 **What the credits were spent on**
 
