@@ -217,14 +217,7 @@ The Cloud Run service provides a managed HTTPS certificate, which is also what m
 
 ## 👥 Team
 
-| Member | Role | Email |
-|---|---|---|
-| [TO FILL] | [TO FILL] | [TO FILL] |
-| [TO FILL] | [TO FILL] | [TO FILL] |
-| [TO FILL] | [TO FILL] | [TO FILL] |
-| [TO FILL] | [TO FILL] | [TO FILL] |
-
-_Solo builders are allowed – delete unused rows._
+Solo Developer
 
 ## 📦 Key endpoints
 
