@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: starorbiter
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: starorbiter-sqlite
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_FALLBACK_MODEL
+        value: gemini-flash-lite-latest
+      - key: DATABASE_PATH
+        value: /data/starorbiter.db
+      - key: FRONTEND_DIST_DIR
+        value: /app/frontend/dist
