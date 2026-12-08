@@ -56,7 +56,7 @@ This section is for anyone who clones the repository and wants to run StarOrbite
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/starorbiter.git
+git clone https://github.com/BilalRizwanKhan/starorbiter.git
 cd starorbiter
 ```
 
